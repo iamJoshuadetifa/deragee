@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Club</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#0a6b32;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+    height:85vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.hero button{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+section{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+    color:#0a6b32;
+}
+
+.players{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.player{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+.player img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.player h3{
+    margin:15px 0;
+}
+
+.player p{
+    margin-bottom:20px;
+    color:#666;
+}
+
+.matches{
+    display:grid;
+    gap:20px;
+}
+
+.match{
+    background:white;
+    padding:20px;
+    border-left:8px solid green;
+    box-shadow:0 5px 10px rgba(0,0,0,.1);
+}
+
+.news{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.article{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table th,table td{
+    padding:15px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+table th{
+    background:#0a6b32;
+    color:white;
+}
+
+.contact{
+    background:#0a6b32;
+    color:white;
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">⚽ Football Club</div>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Team</a></li>
+<li><a href="#">Matches</a></li>
+<li><a href="#">News</a></li>
+<li><a href="#">Tickets</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>WELCOME TO FOOTBALL CLUB</h1>
+
+<p>The Pride. The Passion. The Champions.</p>
+
+<button>Buy Match Tickets</button>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Featured Players</h2>
+
+<div class="players">
+
+<div class="player">
+<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=600&q=80">
+<h3>John Smith</h3>
+<p>Captain • Midfielder</p>
+</div>
+
+<div class="player">
+<img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=600&q=80">
+<h3>Michael James</h3>
+<p>Forward</p>
+</div>
+
+<div class="player">
+<img src="https://images.unsplash.com/photo-1508098682722-e99c643e7485?auto=format&fit=crop&w=600&q=80">
+<h3>David Brown</h3>
+<p>Goalkeeper</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Upcoming Matches</h2>
+
+<div class="matches">
+
+<div class="match">
+<h3>Football Club vs City FC</h3>
+<p>📅 July 30 | 🕒 7:00 PM</p>
+</div>
+
+<div class="match">
+<h3>Football Club vs United FC</h3>
+<p>📅 August 6 | 🕒 5:30 PM</p>
+</div>
+
+<div class="match">
+<h3>Football Club vs Rangers</h3>
+<p>📅 August 15 | 🕒 6:00 PM</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Latest News</h2>
+
+<div class="news">
+
+<div class="article">
+<h3>Club Signs New Striker</h3>
+<p>
+Our club has officially signed a world-class striker ahead of the new season.
+</p>
+</div>
+
+<div class="article">
+<h3>Training Camp Begins</h3>
+<p>
+Players return for preseason training with high expectations.
+</p>
+</div>
+
+<div class="article">
+<h3>Season Tickets Available</h3>
+<p>
+Get your season tickets today and enjoy every home match.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">League Table</h2>
+
+<table>
+
+<tr>
+<th>Position</th>
+<th>Club</th>
+<th>Points</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Football Club</td>
+<td>65</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>City FC</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>United FC</td>
+<td>58</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Rangers FC</td>
+<td>55</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 National Stadium</p>
+
+<p>📞 +234 800 000 0000</p>
+
+<p>✉ info@footballclub.com</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Football Club. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
